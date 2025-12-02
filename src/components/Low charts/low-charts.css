@@ -1,0 +1,37 @@
+.lowchartsspan{
+    display: flex;
+    flex-direction: row;
+    gap: 4rem;
+}
+
+.lowchartsboxes {
+    display: flex;
+    height: 8rem;
+    width: 20rem;
+    gap: 2rem;
+    background-color: white;
+    margin-top: 0.7rem;
+    border-radius: 0.3rem;
+    justify-content: left;
+}
+
+.imgslist {
+    margin-left: 0.8rem;
+    margin-top: 0.8rem;
+    height: 2rem;
+    width: 2rem;
+}
+
+.titlelowscharts{
+    margin-top: 1rem;
+}
+
+.valuelowscharts {
+    margin-top: -1rem;
+    font-size: 3rem;
+}
+
+.infolowscharts {
+    display: flex;
+    flex-direction: column;
+}

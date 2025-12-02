@@ -1,0 +1,33 @@
+.maincountbox {
+    display: flex;
+    flex-direction: row;
+    height: 31rem;
+    width: 92rem;
+    background-color: white;
+    border-radius: 0.5rem;
+}
+
+.lefttxtbox {
+    display: flex;
+    flex-direction: column;
+}
+
+.currentvalue {
+    margin-top: -4rem;
+    margin-left: 10rem;
+    font-size: 10rem;
+    color: black;
+    font-family: 'Poppins-Bold';
+}
+
+.maincounttexts {
+    margin-top: 8rem;
+    color: black;
+    font-size: 2rem;
+    margin-left: 10rem;
+    font-family: 'Poppins-Medium';
+}
+
+.spacebetween {
+  width: 5rem;
+}

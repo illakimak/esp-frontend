@@ -1,0 +1,22 @@
+.maincurrent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.currentbox {
+    background-color: rgb(255, 255, 255);
+    height: 6rem;
+    width: 13rem;
+    border-radius: 0.5rem;
+    margin-left: 1.4rem;
+    margin-right: 1.4rem;
+    margin-top: 1.4rem;
+    margin-bottom: 0.7rem;
+}
+
+.tinyboxtitle {
+    font-size: 0.9rem;
+    color: #071013;
+    font-family: 'Poppins-Medium';
+}
